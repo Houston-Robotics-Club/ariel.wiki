@@ -4,9 +4,8 @@ Steps to get it ready for Ariel:
 
 * Run Windows Update
 * Install [node.js](http://nodejs.org)
-* Install [github app](htts://github.com)
-...
-
-// Clone repo
+* Install [git](https://git-scm.com/download/win)
+* Install [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+* Clone the repo ```git clone https://github.com/houston-robotics-club/ariel```
 
 // Create launcher (alias/script)
